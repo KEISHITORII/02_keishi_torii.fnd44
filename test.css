@@ -1,0 +1,296 @@
+/* resscssをリンクで反映させることも可能 */
+@import url('destyle.css');
+
+h1 {
+    font-size: 2em;
+    font-weight: bold;
+    padding: 30px;
+}
+
+a:not(.logo)hover {
+    color: #646cff;
+    text-decoration: underline;
+}
+
+main {
+    display: flex;
+    gap: 15px;
+}
+
+/*ボタングラデーション 角丸　影つけ　*/
+.btn {
+    background: linear-gradient(45deg,
+            #6a11cb,
+            #2575fc);
+    padding: 15px 30px;
+    color: #fff;
+    font-size: 16px;
+    border-radius: 15px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 1);
+    /*transition　マウス連動アクション　tansformは拡大を遅延　allで全反映も可能*/
+    transition: transform .2s;
+    margin-bottom: 40px;
+    font-weight: bold;
+}
+
+.btn:hover {
+    transform: scale(1.05);
+}
+
+/*ボタングラデーション 角丸　影つけ　*/
+.btn2 {
+    background: linear-gradient(45deg,
+            #2a24cc,
+            #fc2569);
+    padding: 15px 30px;
+    color: #fff;
+    font-size: 16px;
+    border-radius: 15px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 1);
+    /*transition　マウス連動アクション　tansformは拡大を遅延　allで全反映も可能*/
+    transition: transform .2s;
+    margin-bottom: 40px;
+    font-weight: bold;
+    height: 150px;
+}
+
+.btn2:hover {
+    transform: scale(1.05);
+}
+
+.btn3 {
+    background: linear-gradient(45deg,
+            #cc7024,
+            #fc2569);
+    padding: 15px 30px;
+    color: #fff;
+    font-size: 16px;
+    border-radius: 15px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 1);
+    /*transition　マウス連動アクション　tansformは拡大を遅延　allで全反映も可能*/
+    transition: transform .2s;
+    margin-bottom: 40px;
+    font-weight: bold;
+}
+
+.btn3:hover {
+    transform: scale(1.05);
+}
+
+.btn4 {
+    background: linear-gradient(45deg,
+            #24cc78,
+            #fcfc25);
+    padding: 15px 30px;
+    color: #fff;
+    font-size: 16px;
+    border-radius: 15px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 1);
+    /*transition　マウス連動アクション　tansformは拡大を遅延　allで全反映も可能*/
+    transition: transform .2s;
+    margin-bottom: 40px;
+    font-weight: bold;
+}
+
+.btn4:hover {
+    transform: scale(1.05);
+}
+
+.btn4 {
+    background: linear-gradient(45deg,
+            #27cc24,
+            #fcfc25);
+    padding: 15px 30px;
+    color: #fff;
+    font-size: 16px;
+    border-radius: 15px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 1);
+    /*transition　マウス連動アクション　tansformは拡大を遅延　allで全反映も可能*/
+    transition: transform .2s;
+    margin-bottom: 40px;
+    font-weight: bold;
+}
+
+.btn4:hover {
+    transform: scale(1.05);
+}
+
+.btn5 {
+    background: linear-gradient(45deg,
+            #ccc624,
+            #25fcf5);
+    padding: 15px 30px;
+    color: #fff;
+    font-size: 16px;
+    border-radius: 15px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 1);
+    /*transition　マウス連動アクション　tansformは拡大を遅延　allで全反映も可能*/
+    transition: transform .2s;
+    margin-bottom: 40px;
+    font-weight: bold;
+}
+
+.btn5:hover {
+    transform: scale(1.05);
+}
+
+.daikichi {
+    font-size: 7em;
+    font-weight: bold;
+    color: rgb(226, 195, 18);
+    text-align: center;
+    margin-top: 80px;
+    animation: shine 1s ease-out forwards;
+    text-shadow: 0 0 10px gold, 0 0 20px gold, 0 0 30px orange, 0 0 40px orange;
+}
+
+@keyframes shine {
+    0% {
+        opacity: 0;
+        transform: scale(0.5) rotate(-10deg);
+        filter: drop-shadow(0 0 5px gold);
+    }
+
+    60% {
+        opacity: 1;
+        transform: scale(1.1) rotate(5deg);
+        filter: drop-shadow(0 0 20px gold);
+    }
+
+    100% {
+        opacity: 1;
+        transform: scale(1) rotate(0deg);
+        filter: drop-shadow(0 0 30px gold);
+    }
+}
+
+.bad {
+    font-size: 7em;
+    font-weight: bold;
+    color: rgb(255, 0, 0);
+    text-align: center;
+    margin-top: 80px;
+    animation: shake 0.4s ease-in-out;
+}
+
+@keyframes shake {
+    0% {
+        transform: translateX(0);
+    }
+
+    25% {
+        transform: translateX(-10px);
+    }
+
+    50% {
+        transform: translateX(10px);
+    }
+
+    75% {
+        transform: translateX(-10px);
+    }
+
+    100% {
+        transform: translateX(0);
+    }
+}
+
+
+.tyuukichi {
+    font-size: 6em;
+    font-weight: bold;
+    color: rgba(255, 145, 0, 0.756);
+    text-align: center;
+    margin-top: 80px;
+}
+
+.normal {
+    font-size: 5em;
+    font-weight: bold;
+    color: rgba(0, 255, 55, 0.738);
+    text-align: center;
+    margin-top: 80px;
+}
+
+.minibad {
+    font-size: 5em;
+    font-weight: bold;
+    color: rgb(255, 55, 0);
+    text-align: center;
+    margin-top: 80px;
+}
+
+.hazure {
+    font-size: 5em;
+    font-weight: bold;
+    color: rgb(255, 0, 0);
+    text-align: center;
+    margin-top: 80px;
+    animation: shake 0.4s ease-in-out;
+}
+
+.atari {
+    font-size: 5em;
+    font-weight: bold;
+    color: rgba(255, 145, 0, 0.756);
+    text-align: center;
+    margin-top: 80px;
+    animation: sparkle 0.8s ease-out;
+}
+
+@keyframes sparkle {
+    0% {
+        filter: brightness(0.5);
+        transform: scale(0.8);
+    }
+
+    50% {
+        filter: brightness(2);
+        transform: scale(1.2);
+    }
+
+    100% {
+        filter: brightness(1);
+        transform: scale(1);
+    }
+}
+
+.kamikichi {
+    font-size: 9em;
+    font-weight: bold;
+    color: rgb(0, 255, 251);
+    text-align: center;
+    margin-top: 80px;
+    animation: shine 1s ease-out forwards;
+    text-shadow: 0 0 10px gold, 0 0 20px gold, 0 0 30px orange, 0 0 40px orange;
+}
+
+.tyoukichi {
+    font-size: 9em;
+    font-weight: bold;
+    color: silver;
+    text-align: center;
+    margin-top: 80px;
+    animation: shine 1s ease-out forwards;
+    text-shadow: 0 0 10px gold, 0 0 20px gold, 0 0 30px orange, 0 0 40px orange;
+}
+
+.gekireakichi {
+    font-size: 9em;
+    font-weight: bold;
+    color: silver;
+    text-align: center;
+    margin-top: 80px;
+    animation: shine 1s ease-out forwards;
+    text-shadow: 0 0 10px gold, 0 0 20px gold, 0 0 30px orange, 0 0 40px orange;
+}
+
+.tousen {
+    font-size: 9em;
+    font-weight: bold;
+    color: silver;
+    text-align: center;
+    margin-top: 80px;
+    animation: shine 1s ease-out forwards;
+    text-shadow: 0 0 10px gold, 0 0 20px gold, 0 0 30px orange, 0 0 40px orange;
+}
